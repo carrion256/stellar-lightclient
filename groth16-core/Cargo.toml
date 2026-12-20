@@ -2,7 +2,7 @@
 name = "groth16-core"
 version = "0.1.0"
 edition = "2021"
-license = "Apache-2.0"
+license-file = "../LICENSE"
 description = "Host-agnostic Groth16 verification: the shared core behind the NEAR and Soroban verifiers"
 
 # no_std outside tests (see src/lib.rs); only `default-features = false` deps
