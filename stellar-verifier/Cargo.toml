@@ -2,7 +2,7 @@
 name = "stellar-verifier"
 version = "0.1.0"
 edition = "2021"
-license = "Apache-2.0"
+license-file = "../LICENSE"
 description = "Soroban Groth16 verifier over Stellar's native BN254 host functions"
 publish = false
 

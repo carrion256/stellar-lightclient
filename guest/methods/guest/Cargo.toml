@@ -2,6 +2,7 @@
 name = "guest"
 version = "0.1.0"
 edition = "2021"
+license-file = "../../../LICENSE"
 
 # RISC Zero guest program. Natively `cargo test`-able: the zkVM entrypoint is
 # behind the OFF-by-default `zkvm-entrypoint` feature, so plain builds and tests
